@@ -1,14 +1,15 @@
 <!DOCTYPE html>
 <html lang="fr">
   <head>
+    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="title"
-      content="Enzo RYNDERS--VITU | Étudiant en informatique"
+      content="Enzo RYNDERS--VITU | Développeur Full-Stack"
     />
     <meta
       name="description"
-      content="Étudiant en 2ème année de BUT informatique à l'IUT de Laval"
+      content="Développeur Full-Stack diplômé BUT Informatique (IUT de Laval), disponible pour un poste à partir de septembre 2026"
     />
     <meta
       name="news_keywords"
@@ -18,370 +19,312 @@
       property="og:image"
       content="https://enzorv.dev/ressources/enzo.JPEG"
     />
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
     <meta name="language" content="French" />
     <meta name="author" content="Enzo RYNDERS--VITU" />
-    <link rel="stylesheet" href="styles/style.css?v=1.5" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
     />
-    <title>Enzo RYNDERS--VITU | Étudiant en informatique</title>
+
+    <link rel="stylesheet" href="styles/tailwind.css?v=1.0" />
+    <link rel="stylesheet" href="styles/style.css?v=6.0" />
+    <link rel="icon" href="ressources/favicon.svg" type="image/svg+xml" />
+    <title>Enzo RYNDERS--VITU | Développeur Full-Stack</title>
   </head>
-  <header>
-    <div>
-      <p>enzorv.dev</p>
-      <div class="header-nav">
-        <a id="apropos">à-propos-de-moi</a>
-        <a id="projets">projets</a>
-        <a id="contact">contact</a>
-        <a id="portfolio" href="portfolio.html" hidden>portfolio</a>
-      </div>
-    </div>
-  </header>
-  <div class="announcement-banner" hidden>
-    <p>
-      Je recherche un stage en développement informatique du
-      <span class="spanDate">7 avril au 27 juin 2025</span>
-    </p>
-  </div>
-  <body>
-    <div id="aproposCible">
-      <div class="text-container">
-        <h2>Enzo RYNDERS--VITU</h2>
-        <p>Étudiant en 2ème année de BUT informatique à l'IUT de Laval</p>
-      </div>
-      <img
-        src="ressources/enzo.JPEG"
-        alt="Enzo RYNDERS--VITU, étudiant en informatique à l'IUT de Laval"
-        title="Enzo RYNDERS--VITU, étudiant en informatique"
-      />
+  <body class="bg-ink text-[#d6deeb] font-mono antialiased">
+    <div
+      class="border-b border-line bg-panel/60 px-4 py-3 text-center text-sm text-muted"
+    >
+      <span
+        class="mr-2 inline-block h-2 w-2 rounded-full bg-teal align-middle animate-pulse"
+      ></span>
+      <span class="text-muted"># disponible pour un poste à partir de</span>
+      <span class="text-str">septembre 2026</span>
     </div>
 
-    <div id="competences">
-      <h3>Mes Compétences</h3>
-      <div class="skills-container">
-        <div class="skill-item">
-          <i class="fas fa-code skill-icon"></i>
-          <h4>Techniques</h4>
-          <p>Java, SQL, Python, HTML, CSS, PHP, JavaScript, C, GIT</p>
-        </div>
-        <div class="skill-item">
-          <i class="fas fa-lightbulb skill-icon"></i>
-          <h4>Théoriques</h4>
-          <p>Communication, gestion de projet</p>
-        </div>
-        <div class="skill-item">
-          <i class="fas fa-users skill-icon"></i>
-          <h4>Qualités</h4>
-          <p>Esprit d’équipe, autonomie, organisation</p>
-        </div>
+    <header class="sticky top-0 z-50 border-b border-line bg-ink/90 backdrop-blur-lg">
+      <div class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
+        <p class="text-sm text-muted">
+          <span class="text-teal">$</span> cd <span class="text-prop">~/enzorv.dev</span>
+        </p>
+        <nav class="flex flex-wrap items-center gap-1 text-sm">
+          <a id="apropos" class="cursor-pointer rounded px-2 py-1.5 text-func transition hover:bg-white/5 hover:text-teal">whoami</a>
+          <a id="parcours" class="cursor-pointer rounded px-2 py-1.5 text-func transition hover:bg-white/5 hover:text-teal">history</a>
+          <a id="projets" class="cursor-pointer rounded px-2 py-1.5 text-func transition hover:bg-white/5 hover:text-teal">projects</a>
+          <a id="contact" class="cursor-pointer rounded px-2 py-1.5 text-func transition hover:bg-white/5 hover:text-teal">contact</a>
+        </nav>
       </div>
-    </div>
+    </header>
 
-    <div class="timeline-horizontal">
-      <h3>Parcours Scolaire</h3>
-
-      <div class="timeline-bubble">
-        <div class="bubble-content">
-          <h4>Baccalauréat STI2D</h4>
-          <span class="date">2020 - 2023</span>
-          <p>Option Systèmes d’Information et Numérique (SIN)</p>
-          <div class="location-pin">
-            <i class="fas fa-map-marker-alt"></i>Lycée Jean Guéhenno - Fougères
+    <main class="mx-auto max-w-5xl space-y-10 px-4 py-12 sm:px-6">
+      <!-- Hero / whoami -->
+      <section id="aproposCible" class="scroll-mt-20">
+        <div class="reveal overflow-hidden rounded-xl border border-line bg-panel/40 shadow-xl shadow-black/30">
+          <div class="flex items-center gap-2 border-b border-line bg-panel px-4 py-3">
+            <span class="h-3 w-3 rounded-full bg-[#ef5350]"></span>
+            <span class="h-3 w-3 rounded-full bg-[#f6c344]"></span>
+            <span class="h-3 w-3 rounded-full bg-[#5fb85a]"></span>
+            <p class="mx-auto text-xs text-muted">whoami.sh</p>
           </div>
-        </div>
-      </div>
 
-      <div class="timeline-bubble">
-        <div class="bubble-content">
-          <h4>IUT Informatique</h4>
-          <span class="date">2023 - 2025</span>
-          <p>
-            2ème année de BUT informatique, spécialisation en
-            développementd’applications
-          </p>
-          <div class="location-pin">
-            <i class="fas fa-map-marker-alt">IUT de Laval</i>
-          </div>
-        </div>
-      </div>
-    </div>
+          <div class="p-6 text-sm leading-relaxed sm:p-8 sm:text-base">
+            <div class="grid grid-cols-1 items-start gap-10 lg:grid-cols-[1fr_auto]">
+              <div>
+                <p>
+                  <span class="text-str">visitor@enzorv</span><span class="text-[#d6deeb]">:</span><span class="text-prop">~</span><span class="text-[#d6deeb]">$</span>
+                  <span id="typedCommand"></span><span class="blink ml-0.5 inline-block h-4 w-2 bg-[#d6deeb] align-middle"></span>
+                </p>
+                <p class="mt-3"><span class="text-func">enzo-ryndersvitu</span> <span class="text-muted">— Développeur Full-Stack</span></p>
+                <p class="text-muted">BUT Informatique · IUT de Laval · diplômé</p>
 
-    <div class="timeline-horizontal">
-      <h3>Parcours Professionnel</h3>
+                <p class="mt-6 max-w-xl text-muted">
+                  Diplômé d'un BUT Informatique à l'IUT de Laval, j'ai
+                  construit mon expérience à travers plusieurs stages :
+                  refonte de frontend React et intégration d'un LLM à
+                  l'Université de Rennes 2, développement Python chez Airbus
+                  Atlantic. Je recherche aujourd'hui un poste de développeur.
+                </p>
 
-      <div class="timeline-bubble">
-        <div class="bubble-content">
-          <h4>Stage</h4>
-          <span class="date">Fev - 2020</span>
-          <p>Stage d’observation à L’UBO Open Factory de Brest</p>
-          <div class="location-pin">
-            <i class="fas fa-map-marker-alt">UBO Open Factory - Brest</i>
-          </div>
-        </div>
-      </div>
+                <div class="mt-8 space-y-3">
+                  <a
+                    href="ressources/Enzo_RYNDERSVITU_CV.pdf"
+                    download
+                    class="flex w-fit items-center gap-2 rounded border border-teal/40 bg-teal/10 px-4 py-2.5 text-teal transition hover:bg-teal/20"
+                  >
+                    <span class="text-muted">$</span> curl -O cv.pdf
+                  </a>
+                  <a
+                    href="#contactCible"
+                    class="flex w-fit items-center gap-2 rounded border border-line bg-ink/60 px-4 py-2.5 text-[#d6deeb] transition hover:border-teal/40 hover:text-teal"
+                  >
+                    <span class="text-muted">$</span> mail --compose enzo
+                  </a>
+                </div>
+              </div>
 
-      <div class="timeline-bubble">
-        <div class="bubble-content">
-          <h4>Jobs d'été</h4>
-          <span class="date">Été 2022</span>
-          <p>Saisonnier dans une ferme maraîchère</p>
-          <div class="location-pin">
-            <i class="fas fa-map-marker-alt"></i>La ferme de Keredern -
-            Trédarzec
-          </div>
-        </div>
-      </div>
-
-      <div class="timeline-bubble">
-        <div class="bubble-content">
-          <h4>Jobs d'été</h4>
-          <span class="date">Été 2023</span>
-          <p>Saisonnier en grande distribution</p>
-          <div class="location-pin">
-            <i class="fas fa-map-marker-alt"></i>Super U -Tréguier
-          </div>
-        </div>
-      </div>
-
-      <div class="timeline-bubble">
-        <div class="bubble-content">
-          <h4>Jobs d'été</h4>
-          <span class="date">Été 2024</span>
-          <p>Saisonnier en grande distribution</p>
-          <div class="location-pin">
-            <i class="fas fa-map-marker-alt"></i>Super U - Tréguier
-          </div>
-        </div>
-      </div>
-
-      <div class="timeline-bubble">
-        <div class="bubble-content">
-          <h4>Stage</h4>
-          <span class="date">Avril - Juin 2025</span>
-          <p>Stage de développement d'applications MAP chez Airbus Atlantic</p>
-          <div class="location-pin">
-            <i class="fas fa-map-marker-alt"></i>Airbus Atlantic -
-            Montoir-de-Bretagne
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="svg-separator1">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
-        <path
-          fill="var(--cl-bg1)"
-          fill-opacity="1"
-          d="M0,128L30,144C60,160,120,192,180,192C240,192,300,160,360,138.7C420,117,480,107,540,128C600,149,660,203,720,202.7C780,203,840,149,900,122.7C960,96,1020,96,1080,101.3C1140,107,1200,117,1260,101.3C1320,85,1380,43,1410,21.3L1440,0L1440,0L1410,0C1380,0,1320,0,1260,0C1200,0,1140,0,1080,0C1020,0,960,0,900,0C840,0,780,0,720,0C660,0,600,0,540,0C480,0,420,0,360,0C300,0,240,0,180,0C120,0,60,0,30,0L0,0Z"
-        ></path>
-      </svg>
-    </div>
-
-    <div id="projetsCible">
-      <h2>Mes Projets</h2>
-      <div class="project-carousel">
-        <div class="project-card">
-          <div class="project-header">
-            <img
-              src="ressources/morpion.png"
-              alt="Projet Morpion"
-              class="project-image"
-              onclick="openImage(this)"
-            />
-            <div class="project-technologies">
-              <span class="tech-tag" title="JAVA"
-                ><i class="fa-brands fa-java"></i
-              ></span>
+              <div class="mx-auto w-full max-w-[200px] lg:mx-0">
+                <p class="mb-2 text-xs text-muted"># enzo.jpg</p>
+                <img
+                  src="ressources/enzo.JPEG"
+                  alt="Enzo RYNDERS--VITU, développeur informatique"
+                  title="Enzo RYNDERS--VITU, développeur informatique"
+                  class="aspect-square w-full rounded-lg border border-line object-cover"
+                />
+              </div>
             </div>
           </div>
-          <div class="project-content">
-            <h3>Jeu du Morpion</h3>
-            <p>
-              Application pour jouer au jeu du morpion en solo ou à 2 joueurs
-              réalisé dans le cadre de mes études
-            </p>
-            <p>
-              <a
-                href="https://github.com/enzo-rndrsvt/Morpion"
-                class="project-link"
-                target="_blank"
-                ><i class="fab fa-github"></i> Voir sur GitHub</a
-              >
+        </div>
+      </section>
+
+      <!-- Compétences -->
+      <section id="competences" class="scroll-mt-20">
+        <div class="reveal overflow-hidden rounded-xl border border-line bg-panel/40 shadow-xl shadow-black/30">
+          <div class="flex items-center gap-2 border-b border-line bg-panel px-4 py-3">
+            <span class="h-3 w-3 rounded-full bg-[#ef5350]"></span>
+            <span class="h-3 w-3 rounded-full bg-[#f6c344]"></span>
+            <span class="h-3 w-3 rounded-full bg-[#5fb85a]"></span>
+            <p class="mx-auto text-xs text-muted">skills.yaml</p>
+          </div>
+          <div class="p-6 text-sm leading-relaxed sm:p-8 sm:text-base">
+            <p><span class="text-prop">langages</span><span class="text-[#d6deeb]">: [</span><span class="text-str">JavaScript</span><span class="text-[#d6deeb]">, </span><span class="text-str">Python</span><span class="text-[#d6deeb]">, </span><span class="text-str">Java</span><span class="text-[#d6deeb]">, </span><span class="text-str">PHP</span><span class="text-[#d6deeb]">, </span><span class="text-str">Kotlin</span><span class="text-[#d6deeb]">, </span><span class="text-str">C</span><span class="text-[#d6deeb]">, </span><span class="text-str">C#</span><span class="text-[#d6deeb]">, </span><span class="text-str">Bash</span><span class="text-[#d6deeb]">, </span><span class="text-str">Robot Framework</span><span class="text-[#d6deeb]">]</span></p>
+            <p><span class="text-prop">frameworks</span><span class="text-[#d6deeb]">: [</span><span class="text-str">React</span><span class="text-[#d6deeb]">, </span><span class="text-str">Next.js</span><span class="text-[#d6deeb]">, </span><span class="text-str">Vue.js</span><span class="text-[#d6deeb]">, </span><span class="text-str">Spring Boot</span><span class="text-[#d6deeb]">, </span><span class="text-str">Tailwind CSS</span><span class="text-[#d6deeb]">, </span><span class="text-str">Bootstrap</span><span class="text-[#d6deeb]">, </span><span class="text-str">.NET</span><span class="text-[#d6deeb]">]</span></p>
+            <p><span class="text-prop">databases</span><span class="text-[#d6deeb]">: [</span><span class="text-str">MySQL</span><span class="text-[#d6deeb]">, </span><span class="text-str">SQL Server</span><span class="text-[#d6deeb]">, </span><span class="text-str">MongoDB</span><span class="text-[#d6deeb]">]</span></p>
+            <p><span class="text-prop">tools</span><span class="text-[#d6deeb]">: [</span><span class="text-str">Git</span><span class="text-[#d6deeb]">, </span><span class="text-str">VSCode</span><span class="text-[#d6deeb]">, </span><span class="text-str">JetBrains</span><span class="text-[#d6deeb]">, </span><span class="text-str">Figma</span><span class="text-[#d6deeb]">, </span><span class="text-str">Docker</span><span class="text-[#d6deeb]">, </span><span class="text-str">IA</span><span class="text-[#d6deeb]">]</span></p>
+            <p><span class="text-prop">softSkills</span><span class="text-[#d6deeb]">: [</span><span class="text-str">Agile/Scrum</span><span class="text-[#d6deeb]">, </span><span class="text-str">gestion de projet</span><span class="text-[#d6deeb]">, </span><span class="text-str">communication</span><span class="text-[#d6deeb]">, </span><span class="text-str">autonomie</span><span class="text-[#d6deeb]">]</span></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Parcours -->
+      <section id="parcoursCible" class="scroll-mt-20">
+        <div class="grid grid-cols-1 gap-6 lg:grid-cols-2">
+          <div class="reveal overflow-hidden rounded-xl border border-line bg-panel/40 shadow-xl shadow-black/30">
+            <div class="flex items-center gap-2 border-b border-line bg-panel px-4 py-3">
+              <span class="h-3 w-3 rounded-full bg-[#ef5350]"></span>
+              <span class="h-3 w-3 rounded-full bg-[#f6c344]"></span>
+              <span class="h-3 w-3 rounded-full bg-[#5fb85a]"></span>
+              <p class="mx-auto text-xs text-muted">experience.md</p>
+            </div>
+            <div class="space-y-4 p-5 text-sm leading-relaxed sm:text-base">
+              <div class="rounded-lg border border-teal/40 bg-teal/[0.06] p-4">
+                <p class="text-xs text-teal">&gt; stage récent</p>
+                <p class="mt-1"><span class="text-keyword">##</span> <span class="font-semibold text-[#d6deeb]">Stage développement web</span></p>
+                <p class="mt-1 text-xs text-muted"><span class="rounded bg-ink/60 px-1.5 py-0.5 text-str">mars - juillet 2026</span> · Université de Rennes 2</p>
+                <p class="mt-2 text-muted">Refonte du frontend React, développement de nouvelles fonctionnalités et intégration d'un LLM</p>
+              </div>
+
+              <div class="rounded-lg border border-line bg-ink/40 p-4">
+                <p><span class="text-keyword">##</span> <span class="font-semibold text-[#d6deeb]">Stage développement d'applications</span></p>
+                <p class="mt-1 text-xs text-muted"><span class="rounded bg-ink/60 px-1.5 py-0.5 text-str">avril - juin 2025</span> · Airbus Atlantic</p>
+                <p class="mt-2 text-muted">Validation d'un outil existant et développement d'une application Python pour la gestion des non-conformités</p>
+              </div>
+
+              <div class="rounded-lg border border-line bg-ink/40 p-4">
+                <p><span class="text-keyword">##</span> <span class="font-semibold text-[#d6deeb]">Stage d'observation</span></p>
+                <p class="mt-1 text-xs text-muted"><span class="rounded bg-ink/60 px-1.5 py-0.5 text-str">février 2020</span> · UBO Open Factory</p>
+                <p class="mt-2 text-muted">Modélisation 3D et développement d'un piano en Arduino</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal overflow-hidden rounded-xl border border-line bg-panel/40 shadow-xl shadow-black/30 [transition-delay:120ms]">
+            <div class="flex items-center gap-2 border-b border-line bg-panel px-4 py-3">
+              <span class="h-3 w-3 rounded-full bg-[#ef5350]"></span>
+              <span class="h-3 w-3 rounded-full bg-[#f6c344]"></span>
+              <span class="h-3 w-3 rounded-full bg-[#5fb85a]"></span>
+              <p class="mx-auto text-xs text-muted">education.md</p>
+            </div>
+            <div class="space-y-4 p-5 text-sm leading-relaxed sm:text-base">
+              <div class="rounded-lg border border-line bg-ink/40 p-4">
+                <p><span class="text-keyword">##</span> <span class="font-semibold text-[#d6deeb]">BUT Informatique</span> <span class="text-xs text-str">— diplômé</span></p>
+                <p class="mt-1 text-xs text-muted"><span class="rounded bg-ink/60 px-1.5 py-0.5 text-str">2023 - 2026</span> · IUT de Laval</p>
+                <p class="mt-2 text-muted">Spécialisation en développement d'applications</p>
+              </div>
+
+              <div class="rounded-lg border border-line bg-ink/40 p-4">
+                <p><span class="text-keyword">##</span> <span class="font-semibold text-[#d6deeb]">Baccalauréat STI2D</span></p>
+                <p class="mt-1 text-xs text-muted"><span class="rounded bg-ink/60 px-1.5 py-0.5 text-str">2020 - 2023</span> · Lycée Jean Guéhenno, Fougères</p>
+                <p class="mt-2 text-muted">Option Systèmes d'Information et Numérique</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projets -->
+      <section id="projetsCible" class="scroll-mt-20">
+        <div class="reveal overflow-hidden rounded-xl border border-line bg-panel/40 shadow-xl shadow-black/30">
+          <div class="flex items-center gap-2 border-b border-line bg-panel px-4 py-3">
+            <span class="h-3 w-3 rounded-full bg-[#ef5350]"></span>
+            <span class="h-3 w-3 rounded-full bg-[#f6c344]"></span>
+            <span class="h-3 w-3 rounded-full bg-[#5fb85a]"></span>
+            <p class="mx-auto text-xs text-muted">projects/</p>
+          </div>
+          <div class="grid grid-cols-1 gap-5 p-5 sm:p-6 md:grid-cols-2 lg:grid-cols-3">
+            <div class="overflow-hidden rounded-lg border border-line bg-ink/40 transition hover:border-teal/40">
+              <img src="ressources/morpion.png" alt="Projet Morpion" class="h-40 w-full cursor-pointer object-cover" onclick="openImage(this)" />
+              <div class="p-4 text-sm leading-relaxed">
+                <p><span class="text-keyword">###</span> <span class="font-semibold text-[#d6deeb]">Jeu du Morpion</span></p>
+                <p class="mt-1 flex flex-wrap gap-1.5"><span class="rounded bg-ink/60 px-1.5 py-0.5 text-xs text-str">Java</span></p>
+                <p class="mt-2 text-muted">Application pour jouer au morpion en solo ou à 2 joueurs, réalisée dans le cadre de mes études.</p>
+                <a href="https://github.com/enzo-rndrsvt/Morpion" target="_blank" class="mt-3 inline-flex items-center gap-1 text-teal transition hover:text-str"><span class="text-muted">→</span> github.com/Morpion</a>
+              </div>
+            </div>
+
+            <div class="overflow-hidden rounded-lg border border-line bg-ink/40 transition hover:border-teal/40">
+              <img src="ressources/r411race.png" alt="Projet R411 Race" class="h-40 w-full cursor-pointer object-cover" onclick="openImage(this)" />
+              <div class="p-4 text-sm leading-relaxed">
+                <p><span class="text-keyword">###</span> <span class="font-semibold text-[#d6deeb]">R411 Race</span></p>
+                <p class="mt-1 flex flex-wrap gap-1.5"><span class="rounded bg-ink/60 px-1.5 py-0.5 text-xs text-str">Java</span><span class="rounded bg-ink/60 px-1.5 py-0.5 text-xs text-str">Kotlin</span></p>
+                <p class="mt-2 text-muted">Jeu de voiture de course piloté à l'aide d'un capteur, réalisé dans le cadre de mes études.</p>
+                <a href="https://github.com/enzo-rndrsvt/r411_race" target="_blank" class="mt-3 inline-flex items-center gap-1 text-teal transition hover:text-str"><span class="text-muted">→</span> github.com/r411_race</a>
+              </div>
+            </div>
+
+            <div class="overflow-hidden rounded-lg border border-line bg-ink/40 transition hover:border-teal/40">
+              <img src="ressources/qpui.png" alt="Projet question pour un informaticien" class="h-40 w-full cursor-pointer object-cover" onclick="openImage(this)" />
+              <div class="p-4 text-sm leading-relaxed">
+                <p><span class="text-keyword">###</span> <span class="font-semibold text-[#d6deeb]">Question Pour Un Informaticien</span></p>
+                <p class="mt-1 flex flex-wrap gap-1.5"><span class="rounded bg-ink/60 px-1.5 py-0.5 text-xs text-str">Vue.js</span><span class="rounded bg-ink/60 px-1.5 py-0.5 text-xs text-str">Less</span></p>
+                <p class="mt-2 text-muted">Quiz de 15 questions sur l'informatique, réalisé pour Campus En Fête (association Le Studio, IUT de Laval).</p>
+                <a href="https://github.com/enzo-rndrsvt/QuestionPourUnInformaticien" target="_blank" class="mt-3 inline-flex items-center gap-1 text-teal transition hover:text-str"><span class="text-muted">→</span> github.com/QuestionPourUnInformaticien</a>
+              </div>
+            </div>
+
+            <div class="overflow-hidden rounded-lg border border-line bg-ink/40 transition hover:border-teal/40">
+              <img src="ressources/gamecollection.png" alt="Projet game collection" class="h-40 w-full cursor-pointer object-cover" onclick="openImage(this)" />
+              <div class="p-4 text-sm leading-relaxed">
+                <p><span class="text-keyword">###</span> <span class="font-semibold text-[#d6deeb]">Game Collection</span></p>
+                <p class="mt-1 flex flex-wrap gap-1.5"><span class="rounded bg-ink/60 px-1.5 py-0.5 text-xs text-str">PHP</span><span class="rounded bg-ink/60 px-1.5 py-0.5 text-xs text-str">HTML5</span></p>
+                <p class="mt-2 text-muted">Bibliothèque de jeux partagée avec comptes utilisateurs et sauvegardes, réalisée dans le cadre de mes études.</p>
+                <a href="https://github.com/enzo-rndrsvt/game-collection" target="_blank" class="mt-3 inline-flex items-center gap-1 text-teal transition hover:text-str"><span class="text-muted">→</span> github.com/game-collection</a>
+              </div>
+            </div>
+
+            <div class="overflow-hidden rounded-lg border border-line bg-ink/40 transition hover:border-teal/40">
+              <img src="ressources/hotel-reservation.jpg" alt="Projet Application de réservation d'hôtel" class="h-40 w-full cursor-pointer object-cover" onclick="openImage(this)" />
+              <div class="p-4 text-sm leading-relaxed">
+                <p><span class="text-keyword">###</span> <span class="font-semibold text-[#d6deeb]">Réservation d'hôtel</span></p>
+                <p class="mt-1 flex flex-wrap gap-1.5"><span class="rounded bg-ink/60 px-1.5 py-0.5 text-xs text-str">C#</span><span class="rounded bg-ink/60 px-1.5 py-0.5 text-xs text-str">.NET</span></p>
+                <p class="mt-2 text-muted">Application de réservation d'hôtel sur le thème du jeu Skulking, réalisée en groupe dans le cadre de mes études.</p>
+                <div class="mt-3 flex flex-wrap gap-4">
+                  <a href="https://github.com/enzo-rndrsvt/R5.05-Application-de-reservation-dhotels" target="_blank" class="inline-flex items-center gap-1 text-teal transition hover:text-str"><span class="text-muted">→</span> github.com/R5.05</a>
+                  <a href="https://hotel.enzorv.dev/" target="_blank" class="inline-flex items-center gap-1 text-teal transition hover:text-str"><span class="text-muted">→</span> hotel.enzorv.dev</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contactCible" class="scroll-mt-20">
+        <div class="reveal overflow-hidden rounded-xl border border-line bg-panel/40 shadow-xl shadow-black/30">
+          <div class="flex items-center gap-2 border-b border-line bg-panel px-4 py-3">
+            <span class="h-3 w-3 rounded-full bg-[#ef5350]"></span>
+            <span class="h-3 w-3 rounded-full bg-[#f6c344]"></span>
+            <span class="h-3 w-3 rounded-full bg-[#5fb85a]"></span>
+            <p class="mx-auto text-xs text-muted">contact.txt</p>
+          </div>
+          <div class="p-6 text-sm leading-relaxed sm:p-8 sm:text-base">
+            <div class="grid grid-cols-[auto_auto] items-center gap-x-4 gap-y-2">
+              <span class="text-prop">email</span>
+              <span class="flex items-center gap-2">
+                <a href="mailto:enzo.ryndersvitu@yahoo.com" class="text-str transition hover:text-teal hover:underline">enzo.ryndersvitu@yahoo.com</a>
+                <button
+                  type="button"
+                  class="copy-btn rounded p-1 text-muted transition hover:bg-white/5 hover:text-teal"
+                  data-copy="enzo.ryndersvitu@yahoo.com"
+                  aria-label="Copier l'adresse email"
+                >
+                  <i class="fas fa-copy" aria-hidden="true"></i>
+                </button>
+              </span>
+
+              <span class="text-prop">phone</span>
+              <span class="flex items-center gap-2">
+                <a href="tel:0669171369" class="text-str transition hover:text-teal hover:underline">06 69 17 13 69</a>
+                <button
+                  type="button"
+                  class="copy-btn rounded p-1 text-muted transition hover:bg-white/5 hover:text-teal"
+                  data-copy="06 69 17 13 69"
+                  aria-label="Copier le numéro de téléphone"
+                >
+                  <i class="fas fa-copy" aria-hidden="true"></i>
+                </button>
+              </span>
+
+              <span class="text-prop">linkedin</span><a href="https://www.linkedin.com/in/enzo-ryndersvitu/" target="_blank" class="text-str transition hover:text-teal hover:underline">enzo-ryndersvitu</a>
+              <span class="text-prop">github</span><a href="https://github.com/enzo-rndrsvt" target="_blank" class="text-str transition hover:text-teal hover:underline">enzo-rndrsvt</a>
+            </div>
+
+            <p class="mt-8">
+              <span class="text-str">visitor@enzorv</span><span class="text-[#d6deeb]">:</span><span class="text-prop">~</span><span class="text-[#d6deeb]">$</span>
+              <span class="blink ml-1 inline-block h-4 w-2 bg-[#d6deeb] align-middle"></span>
             </p>
           </div>
         </div>
+      </section>
+    </main>
 
-        <div class="project-card">
-          <div class="project-header">
-            <img
-              src="ressources/r411race.png"
-              alt="Projet R411 Race"
-              class="project-image"
-              onclick="openImage(this)"
-            />
-            <div class="project-technologies">
-              <span class="tech-tag" title="JAVA"
-                ><i class="fa-brands fa-java"></i
-              ></span>
-              <span class="tech-tag" title="ANDROID (Kotlin)"
-                ><i class="fa-brands fa-android"></i
-              ></span>
-            </div>
-          </div>
-          <div class="project-content">
-            <h3>R411 Race</h3>
-            <p>
-              Application pour jouer à un jeu de voiture de course à l'aide d'un
-              capteur réalisé dans le cadre de mes études
-            </p>
-            <a
-              href="https://github.com/enzo-rndrsvt/r411_race"
-              class="project-link"
-              target="_blank"
-              ><i class="fab fa-github"></i> Voir sur GitHub</a
-            >
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-header">
-            <img
-              src="ressources/qpui.png"
-              alt="Projet question pour un informaticien"
-              class="project-image"
-              onclick="openImage(this)"
-            />
-            <div class="project-technologies">
-              <span class="tech-tag" title="VUEJS"
-                ><i class="fa-brands fa-vuejs"></i
-              ></span>
-              <span class="tech-tag" title="LESS"
-                ><i class="fa-brands fa-less"></i
-              ></span>
-            </div>
-          </div>
-          <div class="project-content">
-            <h3>Question Pour Un Informaticien</h3>
-            <p>
-              Application réalisé dans le cadre de Campus En Fête à l'iut de
-              Laval pour l'association Le Studio. Le but est de répondre à une
-              série de 15 questions sur le thème de l'informatique
-            </p>
-            <p>
-              <a
-                href="https://github.com/enzo-rndrsvt/QuestionPourUnInformaticien"
-                class="project-link"
-                target="_blank"
-                ><i class="fab fa-github"></i> Voir sur GitHub</a
-              >
-            </p>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-header">
-            <img
-              src="ressources/gamecollection.png"
-              alt="Projet game collection"
-              class="project-image"
-              onclick="openImage(this)"
-            />
-            <div class="project-technologies">
-              <span class="tech-tag" title="HTML5"
-                ><i class="fa-brands fa-html5"></i
-              ></span>
-              <span class="tech-tag" title="CSS3"
-                ><i class="fa-brands fa-css3"></i
-              ></span>
-              <span class="tech-tag" title="PHP"
-                ><i class="fa-brands fa-php"></i
-              ></span>
-            </div>
-          </div>
-          <div class="project-content">
-            <h3>Game Collection</h3>
-            <p>
-              Application de gestion d'une bibliothèque de jeu partagé avec un
-              système de compte et de sauvegarde réalisé dans le cadre de mes
-              études
-            </p>
-            <p>
-              <a
-                href="https://github.com/enzo-rndrsvt/game-collection"
-                class="project-link"
-                target="_blank"
-                ><i class="fab fa-github"></i> Voir sur GitHub</a
-              >
-            </p>
-          </div>
+    <footer class="border-t border-line">
+      <div class="mx-auto flex max-w-5xl flex-col items-center gap-4 px-6 py-8 text-sm text-muted">
+        <p># © 2026 Enzo Rynders-Vitu — tous droits réservés</p>
+        <div class="flex gap-5 text-lg">
+          <a href="https://github.com/enzo-rndrsvt" target="_blank" class="transition hover:text-teal" aria-label="Profil GitHub d'Enzo Rynders-Vitu"><i class="fab fa-github" aria-hidden="true"></i></a>
+          <a href="mailto:enzo.ryndersvitu@yahoo.com" class="transition hover:text-teal" aria-label="Envoyer un email à Enzo Rynders-Vitu"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+          <a href="tel:0669171369" class="transition hover:text-teal" aria-label="Appeler Enzo Rynders-Vitu"><i class="fas fa-phone" aria-hidden="true"></i></a>
         </div>
       </div>
-    </div>
+    </footer>
 
-    <div class="svg-separator2">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
-        <path
-          fill="var(--cl-bg2)"
-          fill-opacity="1"
-          d="M0,128L30,144C60,160,120,192,180,192C240,192,300,160,360,138.7C420,117,480,107,540,128C600,149,660,203,720,202.7C780,203,840,149,900,122.7C960,96,1020,96,1080,101.3C1140,107,1200,117,1260,101.3C1320,85,1380,43,1410,21.3L1440,0L1440,0L1410,0C1380,0,1320,0,1260,0C1200,0,1140,0,1080,0C1020,0,960,0,900,0C840,0,780,0,720,0C660,0,600,0,540,0C480,0,420,0,360,0C300,0,240,0,180,0C120,0,60,0,30,0L0,0Z"
-        ></path>
-      </svg>
-    </div>
-
-    <div id="contactCible">
-      <h3>Contactez-moi</h3>
-      <div class="contact-grid">
-        <a href="mailto:enzo.ryndersvitu@yahoo.com">
-          <div class="contact-card">
-            <i class="fas fa-envelope contact-icon"></i>
-            <h4>Email</h4>
-            <p>enzo.ryndersvitu@yahoo.com</p>
-          </div>
-        </a>
-
-        <a href="tel:0669171369">
-          <div class="contact-card">
-            <i class="fas fa-phone contact-icon"></i>
-            <h4>Téléphone</h4>
-            <p>06 69 17 13 69</p>
-          </div>
-        </a>
-
-        <a href="https://www.linkedin.com/in/enzo-ryndersvitu/" target="_blank">
-          <div class="contact-card">
-            <i class="fa-brands fa-linkedin contact-icon"></i>
-            <h4>Linkedin</h4>
-            <p>enzo-ryndersvitu</p>
-          </div>
-        </a>
-
-        <a href="https://github.com/enzo-rndrsvt" target="_blank">
-          <div class="contact-card">
-            <i class="fab fa-github contact-icon"></i>
-            <h4>GitHub</h4>
-            <p>enzo-rndrsvt</p>
-          </div>
-        </a>
-      </div>
-    </div>
+    <script src="scripts/script.js"></script>
   </body>
-
-  <footer id="siteFooter">
-    <div class="footer-container">
-      <p>&copy; 2025 Enzo Rynders-Vitu | Tous droits réservés</p>
-      <div class="footer-links">
-        <a href="https://github.com/enzo-rndrsvt" target="_blank">
-          <i class="fab fa-github"></i>
-        </a>
-        <a href="mailto:enzo.ryndersvitu@yahoo.com">
-          <i class="fas fa-envelope"></i>
-        </a>
-        <a href="tel:0669171369">
-          <i class="fas fa-phone"></i>
-        </a>
-      </div>
-    </div>
-  </footer>
-  <script src="scripts/script.js"></script>
 </html>

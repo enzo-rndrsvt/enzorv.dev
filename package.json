@@ -1,0 +1,12 @@
+{
+  "name": "enzorv-dev",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Portfolio statique d'Enzo Rynders-Vitu",
+  "scripts": {
+    "build:css": "tailwindcss -i ./public/styles/tailwind-input.css -o ./public/styles/tailwind.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.13"
+  }
+}

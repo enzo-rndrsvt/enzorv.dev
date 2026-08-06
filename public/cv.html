@@ -3,8 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles/style.css?v=1.3" />
-    <title>Mon CV</title>
+    <title>Mon CV | Enzo RYNDERS--VITU</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles/tailwind.css?v=1.0" />
+    <link rel="stylesheet" href="styles/style.css?v=6.0" />
+    <link rel="icon" href="ressources/favicon.svg" type="image/svg+xml" />
     <script>
       var _paq = window._paq = window._paq || [];
       /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
@@ -19,18 +29,26 @@
       })();
     </script>
 </head>
-<header>
-    <div>
-        <a href="/"><p>enzorv.dev</p></a>
-      <div class="header-nav">
-        <a href="/">à-propos-de-moi</a>
-        <a href="/">projets</a>
-        <a href="/">contact</a>
-        <a id="portfolio" href="portfolio.html" hidden>portfolio</a>
-      </div>
+<body class="bg-ink font-mono text-[#d6deeb]">
+    <div class="mx-auto max-w-5xl border-x border-line">
+      <header class="sticky top-0 z-50 bg-[#0b2436]/95 backdrop-blur-lg">
+        <div class="flex items-center gap-2 border-b border-line px-4 py-3">
+          <span class="h-3 w-3 rounded-full bg-[#ef5350]"></span>
+          <span class="h-3 w-3 rounded-full bg-[#f6c344]"></span>
+          <span class="h-3 w-3 rounded-full bg-[#5fb85a]"></span>
+          <p class="mx-auto text-xs text-[#637777]">visitor@enzorv:~</p>
+        </div>
+        <div class="border-b border-line px-4 py-2">
+          <a href="/" class="inline-flex items-center gap-2 text-sm text-[#d6deeb]/70 transition hover:text-teal">
+            <i class="fas fa-arrow-left" aria-hidden="true"></i> <span class="text-[#637777]">$</span> cd ..
+          </a>
+        </div>
+      </header>
+      <iframe
+        src="./ressources/Enzo_RYNDERSVITU_CV.pdf"
+        title="CV d'Enzo Rynders-Vitu au format PDF"
+        class="block h-[calc(100vh-97px)] w-full"
+      ></iframe>
     </div>
-  </header>
-<body>
-    <iframe src="./ressources/Enzo_RYNDERSVITU_CV.pdf" width="100%" height="1000px"></iframe>
 </body>
 </html>
